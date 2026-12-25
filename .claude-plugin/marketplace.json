@@ -1,0 +1,7 @@
+{
+  "name": "chunkimals",
+  "owner": { "name": "reidautov" },
+  "plugins": [
+    { "name": "chunkimals", "source": "./", "description": "Describe a creature, get a blocky, animated 3D model for your game" }
+  ]
+}

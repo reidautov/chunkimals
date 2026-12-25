@@ -1,0 +1,8 @@
+{
+  "name": "chunkimals",
+  "description": "Describe a creature, get a blocky, animated 3D model for your game",
+  "version": "0.1.0",
+  "author": { "name": "reidautov" },
+  "homepage": "https://github.com/reidautov/chunkimals",
+  "license": "MIT"
+}
